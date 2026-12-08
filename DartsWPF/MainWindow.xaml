@@ -14,10 +14,10 @@
         <DataGrid Grid.Column="1" x:Name="DataGrid"/>
         <StackPanel Grid.Column="0">
             <Image x:Name="kep" Height="200" Width="200"/>
-            <Label x:Name="nev" Content="Név"/>
-            <Label Content="Világbajnoki győzelmek"/>
+            <Label x:Name="nevv"/>
+            <Label x:Name="gyozelem"/>
             <Button x:Name="hozzaadas" Content="Saját magam hozzáadása" Click="hozzaadas_click"/>
-            <TextBox x:Name="gyozelmek"/>
+            <TextBox x:Name="ujJatekosNev"/>
         </StackPanel>
     </Grid>
 </Window>
