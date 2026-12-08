@@ -65,10 +65,23 @@ namespace DartsWPF
                 MessageBox.Show(ex.Message);
             }
         }
-
-        private void btnKivalasztas_Click(object sender, RoutedEventArgs e)
+        private void kivalasztas(object sender, SelectionChangedEventArgs e)
         {
-           //feewgewg
+            Player p =DataGrid.SelectedItem as Player;
+            if (p != null)
+            {
+                kep.Source = new BitmapImage(new Uri(p.image_url));
+            }
+        }
+
+        private async void hozzaadas_click(object sender, RoutedEventArgs e)
+        {
+            Player player=new Player(-1,"Beluscsák Zsolt", "2008-01-29", 0,
+                "https://hu.wikipedia.org/wiki/Beluscs%C3%A1k_Zsolt",
+                "https://adatbank.mlsz.hu/img/SzemelyFoto/Foto/1749/1748606.jpg");
+            var t = await client.PostAsJsonAsync(url, player);
+            LoadPlayers();
+
         }
     }
 }
