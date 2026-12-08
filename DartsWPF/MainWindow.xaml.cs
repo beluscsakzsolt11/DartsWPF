@@ -68,7 +68,7 @@ namespace DartsWPF
 
         private void btnKivalasztas_Click(object sender, RoutedEventArgs e)
         {
-           
+           //feewgewg
         }
     }
 }
